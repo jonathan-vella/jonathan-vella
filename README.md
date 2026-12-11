@@ -53,13 +53,13 @@ The [live walkthrough](https://apexops.pro/demo/) follows a real workload throug
 
 **Current Bicep E2E benchmark: 88/100 · Grade B**
 
-[Explore the repository](https://github.com/jonathan-vella/apex) · [Follow the demo](https://apexops.pro/demo/) · [Try the MicroHack](https://microhack.apexops.pro/) · [Use the accelerator](https://github.com/jonathan-vella/apex-accelerator)
+[Explore the repository](https://github.com/jonathan-vella/apex) · [Follow the demo](https://apexops.pro/demo/) · [Try the MicroHack](https://microhack.apexops.pro/) · [Install the plugin](https://github.com/jonathan-vella/apex-plugins)
 
 ---
 
 ## Selected work
 
-- **[APEX Accelerator](https://github.com/jonathan-vella/apex-accelerator)** — start an agent-governed Azure IaC project with the APEX workflow, custom Copilot agents, and Azure Pricing MCP integration.
+- **[APEX Plugins](https://github.com/jonathan-vella/apex-plugins)** — install the self-contained APEX Agent Plugins 1.0.0 package (`apex@apex-plugins`) across VS Code, GitHub Copilot CLI, and GitHub Copilot App.
 - **[Sovereign Cloud Brain Trek](https://github.com/jonathan-vella/microsoft-sovereign-cloud-brain-trek)** — a practical learning journey through sovereign cloud, Azure Local, and Edge AI.
 - **[Azure SMB Reference Framework](https://github.com/jonathan-vella/azure-smb-rf)** — a policy-enforced, security-hardened migration foundation built with Bicep and Azure Verified Modules.
 - **[Azure Arc-enabled SQL Server](https://github.com/jonathan-vella/azure-arc-enabled-sql-server)** — tools, scripts, and guidance for managing hybrid SQL Server estates with Azure Arc.
